@@ -3,7 +3,7 @@ import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 
 const title = 'Nabil Malki (Naabil) — Backend Developer';
-const description = 'Nabil Malki (online as Naabil) is a backend developer building systems, APIs & infrastructure with TypeScript, Node.js, Go and Hono. Currently Working at Dynamick.dev.';
+const description = 'Nabil Malki (online as Naabil) is a backend developer building systems, APIs & infrastructure with TypeScript, Go and rust. Currently Working at Dynamick.dev.';
 
 const posts = (await getCollection('blog'))
   .filter((post) => !post.data.draft)
@@ -16,7 +16,7 @@ const latest = posts[0];
     <p class="eyebrow">whoami</p>
     <h1>Naabil</h1>
     <p class="role">Backend developer building systems, APIs &amp; infrastructure.</p>
-    <p class="stack">Typescript<span>·</span>Go</p>
+    <p class="stack">Typescript<span>·</span>Go<span>·</span>Rust</p>
 
     <hr>
 
@@ -42,7 +42,7 @@ const latest = posts[0];
 
     <nav aria-label="Site links">
       <a href="/blog/">Blog</a>
-      <a href="mailto:info@naabil.com">Email</a>
+      <a href="mailto:me@naabil.com">Email</a>
       <a href="https://www.dynamick.dev" target="_blank" rel="noopener">Dynamick</a>
       <a href="https://github.com/malki-nabil" target="_blank" rel="noopener">Github</a>
       <a href="https://x.com/NaabilMalki" target="_blank" rel="noopener">X / Twitter</a>

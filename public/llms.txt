@@ -4,7 +4,10 @@
 
 ## About
 
-Naabil is a backend developer working primarily with TypeScript, Node.js, Go and Hono. He builds backend tooling, APIs and infrastructure. He is currently working at dynamick.dev
+Naabil is a backend developer working primarily with TypeScript, Go and Rust. He builds backend tooling, APIs and infrastructure. He is currently working at dynamick.dev
+
+## Contact
+- Email: me@naabil.com
 
 ## Links
 
@@ -17,4 +20,4 @@ Naabil is a backend developer working primarily with TypeScript, Node.js, Go and
 
 ## Tech stack
 
-TypeScript, Node.js, Go, Hono
+TypeScript, Go, Rust
