@@ -44,10 +44,25 @@ body.site-home {
   align-items: center;
   justify-content: center;
   overflow: hidden;
+  padding-bottom: calc(6vh + clamp(140px, 22vw, 360px));
 }
 
 body.site-page {
   overflow: visible;
+  padding-bottom: calc(6vh + clamp(140px, 22vw, 360px));
+}
+
+.site-footer {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 0;
+  height: clamp(140px, 22vw, 360px);
+  background: url('/footer.jpeg') center 16% / cover no-repeat;
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 38%);
+  mask-image: linear-gradient(to bottom, transparent 0%, #000 38%);
+  pointer-events: none;
 }
 
 main {
