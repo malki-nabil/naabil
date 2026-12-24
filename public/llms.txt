@@ -16,6 +16,7 @@ Naabil is a backend developer working primarily with TypeScript, Go and Rust. He
 - Dynamick (current work): https://www.dynamick.dev
 - Github : https://github.com/malki-nabil
 - Dotfiles: https://github.com/malki-nabil/.dotfiles
+- YouTube: https://youtube.com/@com.naabil
 - X / Twitter: https://x.com/NaabilMalki
 - Ko-fi: https://ko-fi.com/naabil
 
