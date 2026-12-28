@@ -12,6 +12,30 @@ const latest = posts[0];
 ---
 
 <BaseLayout title={title} description={description} bodyClass="site-home">
+  <div class="corner-links">
+    <a
+      class="corner-link corner-link--dynamick"
+      href="https://www.dynamick.dev/"
+      target="_blank"
+      rel="noopener"
+      aria-label="Visit Dynamick's website"
+    >
+      <img src="https://www.dynamick.dev/dynamick-logo.svg" alt="" width="22" height="22" />
+      <span>Dynamick</span>
+    </a>
+
+    <a
+      class="corner-link corner-link--mouhinou"
+      href="https://mouhinou.vercel.app/"
+      target="_blank"
+      rel="noopener"
+      aria-label="Visit Mouhinou's website"
+    >
+      <img src="https://mouhinou.vercel.app/favicon.svg" alt="" width="22" height="22" />
+      <span>Mouhinou</span>
+    </a>
+  </div>
+
   <main>
     <h1>Naabil</h1>
     <p class="role">Backend developer building systems, APIs &amp; infrastructure.</p>
@@ -51,3 +75,80 @@ const latest = posts[0];
     </nav>
   </main>
 </BaseLayout>
+
+<style>
+  .corner-links {
+    position: absolute;
+    top: clamp(16px, 3vw, 28px);
+    left: clamp(16px, 3vw, 28px);
+    right: clamp(16px, 3vw, 28px);
+    z-index: 2;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px 14px;
+    pointer-events: none;
+  }
+
+  .corner-link {
+    --corner-accent: var(--ink);
+    --corner-border: rgba(22, 20, 18, 0.2);
+    --corner-tint: rgba(244, 241, 234, 0.78);
+    --corner-contrast: var(--bg);
+    pointer-events: auto;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 7px 12px 7px 9px;
+    border: 1px solid var(--corner-border);
+    border-radius: 999px;
+    background: var(--corner-tint);
+    color: var(--ink);
+    font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+    font-size: 0.7rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    text-decoration: none;
+    backdrop-filter: blur(8px);
+    transition:
+      transform 0.2s ease,
+      background-color 0.2s ease,
+      border-color 0.2s ease,
+      color 0.2s ease;
+  }
+
+  .corner-link--dynamick {
+    --corner-accent: #e91636;
+    --corner-border: rgba(233, 22, 54, 0.55);
+    --corner-tint: rgba(233, 22, 54, 0.06);
+    --corner-contrast: #fff;
+  }
+
+  .corner-link--mouhinou {
+    --corner-accent: #3eb31e;
+    --corner-border: rgba(62, 179, 30, 0.55);
+    --corner-tint: rgba(62, 179, 30, 0.08);
+    --corner-contrast: #0e2a06;
+  }
+
+  .corner-link img {
+    display: block;
+    width: 22px;
+    height: 22px;
+    border-radius: 4px;
+    object-fit: contain;
+  }
+
+  .corner-link:hover {
+    transform: translateY(-1px);
+    border-color: var(--corner-accent);
+    background: var(--corner-accent);
+    color: var(--corner-contrast);
+  }
+
+  .corner-link--dynamick:hover {
+    background: rgba(255, 255, 255, 0.92);
+    color: var(--corner-accent);
+  }
+</style>
